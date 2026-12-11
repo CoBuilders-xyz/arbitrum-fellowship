@@ -30,7 +30,7 @@ Install everything below **before Week 1**. The fellowship moves fast and you do
 | Tool                  | Min version       | What it's for                            |
 | --------------------- | ----------------- | ---------------------------------------- |
 | **Git**               | 2.x               | Version control, forking this repo       |
-| **Node.js**           | 20 LTS            | Hardhat, frontend tooling, scripts       |
+| **Node.js**           | 22 LTS            | Hardhat, frontend tooling, scripts       |
 | **pnpm** _or_ **npm** | pnpm 9+ / npm 10+ | Package management                       |
 | **Foundry**           | latest            | Forge, Cast, Anvil, Chisel               |
 | **Rust**              | 1.81+ (stable)    | Stylus contracts from Week 3 on          |
@@ -72,7 +72,7 @@ Run these commands to verify your setup is complete:
 
 ```bash
 git --version           # >= 2.x
-node -v                 # >= 20
+node -v                 # >= 22
 forge --version         # Foundry
 rustup show             # stable + wasm32-unknown-unknown
 cargo stylus --version  # cargo-stylus CLI

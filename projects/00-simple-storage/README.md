@@ -13,7 +13,7 @@ A minimal Solidity smart contract that stores and retrieves a single `uint256` v
 
 ## Prerequisites
 
-- [Node.js](https://nodejs.org) >= 18 (for Hardhat)
+- [Node.js](https://nodejs.org) >= 22 (for Hardhat)
 - [Foundry](https://book.getfoundry.sh/getting-started/installation) (for Foundry)
 
 ## Project Structure
