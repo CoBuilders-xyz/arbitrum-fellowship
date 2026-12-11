@@ -11,5 +11,22 @@
     "@nomicfoundation/hardhat-toolbox": "^5.0.0",
     "dotenv": "^16.4.0",
     "hardhat": "^2.22.0"
+  },
+  "overrides": {
+    "lodash": "^4.18.1",
+    "serialize-javascript": "^7.1.5",
+    "tmp": "^0.2.7",
+    "ethers": {
+      "ws": "^8.23.2"
+    },
+    "@ethersproject/providers": {
+      "ws": "^8.23.2"
+    },
+    "ethjs-unit": {
+      "bn.js": "^4.12.3"
+    },
+    "number-to-bn": {
+      "bn.js": "^4.12.3"
+    }
   }
 }
